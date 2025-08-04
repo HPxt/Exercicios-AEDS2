@@ -1,0 +1,26 @@
+class Recursividade{
+    private static int somarPares(int proximo, int limite){
+        if (proximo > limite){
+            return 0;
+        }
+        else{
+            return proximo + somarPares(proximo+2,limite);
+        }
+    }
+    public static int somarPares(int limite){
+        return somarPares(2, limite);
+    }
+
+    private static double somarVetorDouble(int posicao, double [] vetor){
+       if(posicao == vetor.length - 1){
+        return (vetor(vetor.length -1))
+       }
+
+       else{
+        return vetor [posicao]+ somarVetorDouble(posicao+ 1, vetor)}
+    }
+    public static double somarVetorDouble(double[] vetor){
+         return somarVetorDouble(0,vetor);
+
+    }
+}
